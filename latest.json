@@ -1,6 +1,11 @@
 {
-  "build": 121,
-  "url": "https://github.com/nanoqoi/boats-adrift-releases/releases/download/staging-121/Boats_Adrift_Preview_v0.1.0-rc.12_portable.exe",
-  "sha256": "2a6f9c7c858c2785369bcb8d5239d0761bb16911a37083fb6e2bf7e38dd9bf26",
-  "signature": "8ezI4s/APzDk3ZWN6/MdGq2g2uEk/2HDYyjCXDM++zfUZ9KOFJ3d/WvTeMVqkfrUaj3Tvuj7toEOkV/FLNh7AA=="
+  "build": 122,
+  "url": "https://github.com/nanoqoi/boats-adrift-releases/releases/download/staging-122/Boats_Adrift_Preview_v0.1.0-rc.13_portable.exe",
+  "sha256": "2da9671b3a6d2cc2f1531a716fc3ef7cf6cc073e7b3ccc0f5ca9ec026f27ef6f",
+  "signature": "pBOQu0wrQ6vZ76pFQCSGnuRqt8S+aqDm0Xp9cJrQRHlqa7snVR3TOzD+cYbLqwjsarL7/0IEkD8Cl6qMaL74Aw==",
+  "linux": {
+    "url": "https://github.com/nanoqoi/boats-adrift-releases/releases/download/staging-122/Boats_Adrift_Preview_v0.1.0-rc.13_linux",
+    "sha256": "0e7e486c68a687c00ba1b0ae628b334c39e57e29971929ba08244b074b059b86",
+    "signature": "RDa33H19PR5f3HzjD9+C5XhbmTRX/Ibm1l8f3bLDxLI6Fh2DVL6xMDkV9FNOaHM4SzrWQNegXGTJHG5KxgH8Bg=="
+  }
 }
